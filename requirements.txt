@@ -1,0 +1,11 @@
+# ZDT X42S 闭环步进电机上位机依赖
+# Emm_V5 固件协议
+#
+# 安装命令:
+#   pip install -r requirements.txt
+#
+# 或使用 conda:
+#   conda install -c conda-forge pyqt pyqt5-qt5 pyqt5-sip pyserial
+
+PyQt5>=5.15.0
+pyserial>=3.5
